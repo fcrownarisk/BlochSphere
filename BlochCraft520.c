@@ -113,7 +113,7 @@ void getNormal(float x, float y, float z, float* nx, float* ny, float* nz) {
 }
 
 // 计算球面上两点之间的大圆距离（弧度）
-float greatCircleDist(float theta1, float phi1, float theta2, float phi2) {
+float greatCircleDist(float theta1, phi1, theta2, phi2) {
     float dx = sinf(theta1)*cosf(phi1) - sinf(theta2)*cosf(phi2);
     float dy = cosf(theta1) - cosf(theta2);
     float dz = sinf(theta1)*sinf(phi1) - sinf(theta2)*sinf(phi2);
@@ -122,7 +122,7 @@ float greatCircleDist(float theta1, float phi1, float theta2, float phi2) {
 }
 
 // ====================== 方块管理 ======================
-void addBlock(float theta, float phi, float r, BlockType type) {
+void addBlock(float theta, phi, r, BlockType type) {
     if (blockCount >= blockCapacity) {
         blockCapacity = blockCapacity == 0 ? 256 : blockCapacity * 2;
         blocks = realloc(blocks, blockCapacity * sizeof(Block));
