@@ -19,7 +19,7 @@
 #include "cJSON.h"
 
 // -------------------- 常量 --------------------
-#define PI 3.14159265358979323846
+#define PI 3.1415926
 #define MAX_VECTORS 20
 #define TRAIL_LENGTH 500          // 每个矢量最多保存的历史点数
 
