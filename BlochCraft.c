@@ -21,7 +21,7 @@
 #include <time.h>
 
 // ====================== 常量 ======================
-#define PI 3.14159265358979323846f
+#define PI 3.1415926f
 #define SPHERE_RADIUS 5.0f               // Bloch 球半径
 #define MAX_BLOCKS 2048                  // 最大方块数量（动态数组）
 #define MOVE_SPEED 2.5f
